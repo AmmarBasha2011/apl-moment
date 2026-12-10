@@ -3,7 +3,7 @@
  "package": "moment",
  "version": "1.0.0",
  "title": "مكتبة moment للغة APL",
- "description": "مكتبة moment للغة APL. كلمات عربية للغة APL تلف حزمة moment.",
+ "description": "التعامل مع التواريخ والأوقات بسهولة بأسماء عربية: الوقت الحالي والتوقيت العالمي.",
  "entry": "moment_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
